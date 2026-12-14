@@ -1,0 +1,28 @@
+remote_theme: simplonco/simplonline-ressources-jekyll-theme
+
+title: "Maîtriser la Documentation Technique d'Entreprise"
+description: "Comprendre les enjeux de la documentation technique en entreprise (GED, RGPD, ITIL), distinguer DAT et MEX, structurer et versionner sa documentation et choisir ses outils (Git, Obsidian, MkDocs, Draw.io)."
+github_org: simplonco
+lang: fr
+
+show_toc: true
+
+readme_index:
+  with_frontmatter: true
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  auto_ids: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+plugins:
+  - jekyll-readme-index
+  - jekyll-remote-theme
+  - jekyll-stepper
